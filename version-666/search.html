@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>影片搜索-高清影视片库</title>
+  <meta name="description" content="搜索日韩最新电影视频、高清影视片库热门影片与口碑佳作，支持片名、类型、地区、年份和标签检索。">
+  <meta name="keywords" content="影片搜索,日韩最新电影视频,免费在线观看,高清影视片库,热门影片,口碑佳作,在线点播,资源">
+  <link rel="stylesheet" href="./assets/app.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="./index.html" aria-label="高清影视片库">
+      <span class="brand-mark">▶</span>
+      <span>高清影视片库</span>
+    </a>
+    <nav class="main-nav" aria-label="主导航">
+      <a href="./index.html">首页</a>
+      <a href="./categories.html">分类</a>
+      <a href="./ranking.html">排行榜</a>
+      <a href="./search.html" class="active">搜索</a>
+          <a href="./korea-japan-hot.html">日韩热映</a>
+          <a href="./suspense-crime.html">悬疑犯罪</a>
+          <a href="./love-drama.html">爱情剧情</a>
+          <a href="./action-adventure.html">动作冒险</a>
+          <a href="./family-healing.html">家庭治愈</a>
+          <a href="./fantasy-scifi.html">科幻奇幻</a>
+    </nav>
+    <form class="header-search" action="./search.html" method="get">
+      <input type="search" name="q" placeholder="搜索影视作品..." aria-label="搜索影视作品">
+      <button type="submit">搜索</button>
+    </form>
+    <button class="menu-toggle" type="button" aria-label="展开导航" data-menu-toggle>☰</button>
+  </div>
+  <div class="mobile-panel" data-mobile-panel>
+    <a href="./index.html">首页</a>
+    <a href="./categories.html">分类</a>
+    <a href="./ranking.html">排行榜</a>
+    <a href="./search.html">搜索</a>
+    <a href="./korea-japan-hot.html">日韩热映</a>
+    <a href="./suspense-crime.html">悬疑犯罪</a>
+    <a href="./love-drama.html">爱情剧情</a>
+    <a href="./action-adventure.html">动作冒险</a>
+    <a href="./family-healing.html">家庭治愈</a>
+    <a href="./fantasy-scifi.html">科幻奇幻</a>
+    <a href="./history-war.html">历史战争</a>
+    <a href="./comedy-life.html">喜剧人生</a>
+    <form action="./search.html" method="get">
+      <input type="search" name="q" placeholder="搜索影视作品..." aria-label="搜索影视作品">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+<main class="page-main">
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">影片搜索</p>
+      <h1>搜索高清影视片库</h1>
+      <p>输入片名、年份、地区、类型或标签，快速查找可在线观看的影片。</p>
+      <form class="search-page-form" action="./search.html" method="get">
+        <input type="search" name="q" id="searchPageInput" placeholder="搜索影视作品..." aria-label="搜索影视作品">
+        <button type="submit" class="btn btn-primary">搜索</button>
+      </form>
+    </div>
+  </section>
+  <section class="container content-section">
+    <div class="section-heading">
+      <div>
+        <p>搜索结果</p>
+        <h2 id="searchResultTitle">影片检索</h2>
+      </div>
+    </div>
+    <div class="movie-grid" id="searchResults"></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="footer-brand" href="./index.html"><span class="brand-mark">▶</span>高清影视片库</a>
+      <p>提供日韩最新电影视频免费在线观看服务，所有内容源自高清影视片库。支持热门影片与口碑佳作的在线点播。</p>
+    </div>
+    <div>
+      <h2>影片分类</h2>
+      <div class="footer-links">
+        <a href="./korea-japan-hot.html">日韩热映</a>
+        <a href="./suspense-crime.html">悬疑犯罪</a>
+        <a href="./love-drama.html">爱情剧情</a>
+        <a href="./action-adventure.html">动作冒险</a>
+        <a href="./family-healing.html">家庭治愈</a>
+        <a href="./fantasy-scifi.html">科幻奇幻</a>
+      </div>
+    </div>
+    <div>
+      <h2>快捷入口</h2>
+      <div class="footer-links">
+        <a href="./categories.html">分类总览</a>
+        <a href="./ranking.html">热门排行</a>
+        <a href="./search.html">影片搜索</a>
+        <a href="./index.html#all-movies">全部影片</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 高清影视片库 版权所有</div>
+</footer>
+  <script src="./assets/search-data.js"></script>
+  <script src="./assets/site.js"></script>
+
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?95df08bc498ee0333203841fd6fee1eb";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</body>
+</html>

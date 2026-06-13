@@ -1,0 +1,25 @@
+{
+  "parsed_movies": 2000,
+  "detail_pages": 2000,
+  "html_pages": 2015,
+  "categories": {
+    "japan-korea": 200,
+    "hd-movies": 200,
+    "drama-series": 200,
+    "suspense-thriller": 200,
+    "romance-family": 200,
+    "comedy-life": 200,
+    "action-adventure": 200,
+    "fantasy-animation": 200,
+    "history-documentary": 200,
+    "new-release": 200
+  },
+  "analytics_missing": [],
+  "jpg_files": [],
+  "forbidden_violations": [
+    [
+      "movie-1171.html",
+      "制作过程"
+    ]
+  ]
+}
